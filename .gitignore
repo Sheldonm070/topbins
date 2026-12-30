@@ -1,0 +1,12 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild*/
+/Final Build/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/ProfilerCaptures/
+.vs/
+*.csproj
+*.sln
